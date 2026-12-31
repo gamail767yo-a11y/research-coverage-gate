@@ -15,3 +15,7 @@ venv/
 /report.json
 /matrix.html
 /selected.json
+
+/export-audit.html
+/export-partial.json
+/export-reconciled.json

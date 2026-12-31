@@ -1,7 +1,7 @@
-"""Scoped fixture coverage and explicit opt-in public metadata observation."""
+"""Audit selected research coverage locally; fixtures, exported data and metadata preview."""
 import argparse
 import json
-from . import matrix,public_api,evidence
+from . import matrix,public_api,evidence,export_audit
 from .scenario import SCENARIOS,FixtureError,fixture_plan,read_plan,run_scenario,sample_manual_fixture,run_manual_fixture,run_fixture_session
 
 def main(argv=None):
@@ -33,12 +33,32 @@ def main(argv=None):
     matrix_run.add_argument("--plan",required=True)
     matrix_run.add_argument("--expected-sha256",required=True)
     matrix_run.add_argument("--html",action="store_true")
+    exported=sub.add_parser("audit-export",help="reconcile explicitly selected GitHub REST JSON pages; never live coverage")
+    exported.add_argument("--repository",required=True)
+    exported.add_argument("--target-kind",choices=("issue","pull"),default="issue")
+    exported.add_argument("--number",required=True,type=int)
+    exported.add_argument("--pages",required=True,nargs=2,metavar=("FILE","SHA256"))
+    exported.add_argument("--before",nargs=2,metavar=("FILE","SHA256"))
+    exported.add_argument("--after",nargs=2,metavar=("FILE","SHA256"))
+    exported.add_argument("--page-size",type=int,default=100)
+    exported.add_argument("--html",action="store_true")
+    exported.add_argument("--require-reconciled",action="store_true",help="exit 3 if selected export does not reconcile; not a live verdict")
     public=sub.add_parser("public-check",help="one explicit official public metadata GET, never full coverage")
     public.add_argument("--repository",required=True)
     public.add_argument("--target-kind",choices=("issue","pull"),default="issue")
     public.add_argument("--number",type=int,required=True)
     public.add_argument("--confirm-public-get",action="store_true",required=True)
     args=p.parse_args(argv)
+    if args.command=="audit-export":
+        try:
+            result=export_audit.audit(args.repository,args.target_kind,args.number,args.pages,
+                                      before=args.before,after=args.after,page_size=args.page_size)
+            exit_code=3 if args.require_reconciled and result["export_status"]!="RECONCILED_EXPORT" else 0
+        except export_audit.ExportError as error:
+            result=export_audit.error_report(error)
+            exit_code=2
+        print(export_audit.render(result) if args.html else json.dumps(result,sort_keys=True,indent=2))
+        return exit_code
     try:
         if args.command=="matrix-demo-plan":result=matrix.demo_plan()
         elif args.command=="matrix-plan":

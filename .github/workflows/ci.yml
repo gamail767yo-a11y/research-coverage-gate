@@ -39,3 +39,10 @@ jobs:
           python -m research_gate matrix-run --plan plan.json --expected-sha256 "$pin" > report.json
           python -m research_gate matrix-run --plan plan.json --expected-sha256 "$pin" --html > matrix.html
           python -c 'import json; from pathlib import Path; r=json.loads(Path("report.json").read_text()); assert r["overall_status"] == "INCOMPLETE" and r["covered_source_count"] == 2 and r["sources"][1]["missing_count"] == 24; assert Path("matrix.html").is_file()'
+
+      - name: Reproduce selected export audit examples
+        shell: bash
+        run: |
+          python examples/export-audit/demo.py > export-partial.json
+          python examples/export-audit/demo.py --complete > export-reconciled.json
+          python -c 'import json; a=json.load(open("export-partial.json")); b=json.load(open("export-reconciled.json")); assert a["export_status"]=="PARTIAL_EXPORT" and a["missing_count_if_stable"]==24; assert b["export_status"]=="RECONCILED_EXPORT" and b["live_coverage_status"]=="UNKNOWN"'

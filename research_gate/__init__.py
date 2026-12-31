@@ -1,1 +1,1 @@
-"""Research Coverage Gate — clean-room synthetic offline prototype."""
+"""Research Coverage Gate — offline fixtures and selected export diagnostics."""
