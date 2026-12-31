@@ -2,15 +2,40 @@
 
 <img src="assets/hero.svg" alt="Research Coverage Gate — know what your research actually covers" width="100%">
 
-**Know what was observed. Know what is missing. Never mistake blocked access for evidence.**
+**Did you really collect every GitHub comment? Detect missing pages before an AI research report treats them as facts.**
 
-`v0.2.0-preview` · Python 3.12+ · Standard-library runtime · Offline-first · MIT
+`v0.3.0-preview candidate` · Python 3.12+ · Standard-library runtime · Offline-first · MIT
 
-[Quickstart](#quickstart) · [Demo](#demo) · [Coverage model](#coverage-model) · [Architecture](docs/ARCHITECTURE.md) · [Limits](#scope-and-limitations)
+[Try in 30 seconds](#try-in-30-seconds) · [Audit your own export](docs/EXPORT-AUDIT.md) · [Fixture demo](#demo) · [Coverage model](#coverage-model) · [Architecture](docs/ARCHITECTURE.md) · [Limits](#scope-and-limitations)
 
 </div>
 
 ---
+
+## Try in 30 seconds
+
+Clone, then run with Python 3.12+; no package installation, API key, account or network request by the demo.
+
+```bash
+git clone https://github.com/gamail767yo-a11y/research-coverage-gate.git
+cd research-coverage-gate
+python examples/export-audit/demo.py
+python examples/export-audit/demo.py --html > export-audit.html
+```
+
+Open `export-audit.html` locally. The included invented REST-shaped export contains 50 comments; both metadata snapshots report 74. The actual CLI returns:
+
+| Expected | Selected | Missing | Export result |
+|---:|---:|---:|---|
+| 74 | 50 | 24 | PARTIAL_EXPORT |
+
+Run the matching two-page example with `python examples/export-audit/demo.py --complete` (74/74). Its result is **RECONCILED_EXPORT**, not live COMPLETE. [Actual JSON output](examples/export-audit/partial-report.json) · [HTML report (download and open)](examples/export-audit/partial-report.html).
+
+## Audit your own GitHub export
+
+**New candidate capability:** import your own explicitly selected GitHub REST JSON files, independent of the bundled fixtures. Accepts the body-only page array produced by `gh api --paginate --slurp` and optional opening/closing issue metadata. Verify SHA-256 pins, comment scope, page shapes, duplicate or reordered IDs, available bodies and count agreement. The CLI writes a redacted JSON or HTML report with no credentials, comment text, user names or source URLs.
+
+See [the exact export workflow, quickstart and exit codes](docs/EXPORT-AUDIT.md). The audit never launches `gh`, fetches URLs or consumes credentials. It does not claim that the source is current, authenticated or complete: body-only exports lack trusted transport headers and chronology. Live coverage stays **UNKNOWN**, even when reported and selected counts match.
 
 ## The problem
 
@@ -117,7 +142,7 @@ The [architecture notes](docs/ARCHITECTURE.md) map the original modules and trus
 
 ## Scope and limitations
 
-This release validates **selected synthetic REST-shaped observations**. It does not prove semantic truth, all historical content, source authentication, account access, global completeness, or authorization to perform another action. It is not suitable as a production research access or security service.
+The existing fixture path validates **selected synthetic REST-shaped observations**. The new, separate export audit checks explicitly supplied local JSON bodies, never source authentication or live coverage. It does not prove semantic truth, all historical content, source authentication, account access, global completeness, or authorization to perform another action. It is not suitable as a production research access or security service.
 
 A separate explicitly opted-in `public-check` preview is limited to **one** selected public GitHub metadata GET. It never claims comment coverage. The actual environment check stopped before sending a request because the configured proxy was unsupported; no successful live API retrieval has been demonstrated. See [public metadata adapter and limits](docs/matrix-and-public-api-v0.2.md). There is no account, secret, redirect, pagination, automatic retry or fallback in that path.
 
@@ -129,7 +154,7 @@ In-process chronology is not durable trusted history across restarts. A complete
 python -m unittest discover -s tests -v
 ```
 
-The deterministic DOM test requires Node.js on PATH. The runtime itself uses only Python's standard library. The reviewed v0.2 baseline and clean unpack passed 148/148 tests; actual local browser checks passed at desktop and two mobile viewport widths. See [validation](docs/VALIDATION.md). A new CI workflow runs the offline suite on pushes and pull requests; no hosted CI status is claimed before it runs.
+The deterministic DOM test requires Node.js on PATH. The runtime itself uses only Python's standard library. The reviewed v0.2 baseline and clean unpack passed 148/148 tests; actual local browser checks passed at desktop and two mobile viewport widths. The v0.3 candidate adds separate public-entrypoint import regressions and retains the old suite; see [candidate verification](docs/EXPORT-AUDIT-VERIFICATION.md). See [validation](docs/VALIDATION.md). A new CI workflow runs the offline suite on pushes and pull requests; no hosted CI status is claimed before it runs.
 
 [Contribute](CONTRIBUTING.md) · [Security policy](SECURITY.md) · [Changelog](CHANGELOG.md) · [License](LICENSE) · [Notices](NOTICE.md)
 

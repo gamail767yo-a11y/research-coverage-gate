@@ -1,0 +1,29 @@
+{
+  "authorized": false,
+  "collection": "issue-conversation-comments-only",
+  "coverage_status": "UNKNOWN",
+  "expected_count_after": 74,
+  "expected_count_before": 74,
+  "expected_count_if_stable": 74,
+  "export_status": "PARTIAL_EXPORT",
+  "live_coverage_status": "UNKNOWN",
+  "live_ready": false,
+  "metadata_values_match": true,
+  "missing_count_if_stable": 24,
+  "mode": "offline_selected_body_export",
+  "observed_count": 50,
+  "page_counts": [
+    50
+  ],
+  "page_size": 50,
+  "reason": "observed_count_below_reported_count",
+  "schema": "research-coverage.export-audit.v1",
+  "selected_page_count": 1,
+  "sha256_pins": {
+    "after": "d33f4707d69d6f4ab707980a29dbacb69e103a0a97be205f3134c660d3706770",
+    "before": "d33f4707d69d6f4ab707980a29dbacb69e103a0a97be205f3134c660d3706770",
+    "pages": "1d938b50e49cd01b0558bba48c018a7e307f5ae38354a16938b4bd622b3cb4af"
+  },
+  "source_authenticated": false,
+  "transport_verified": false
+}

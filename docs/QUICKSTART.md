@@ -4,6 +4,10 @@
 
 Python 3.12+ for the CLI. No runtime third-party Python packages. Node.js is required only for deterministic DOM tests.
 
+## Audit a real-user export (separate v0.3 candidate)
+
+Run `python examples/export-audit/demo.py` from the repository root for the 50/74 invented case. For user-selected exported JSON, see [export audit](EXPORT-AUDIT.md), not the legacy fixture commands.
+
 ## Matrix workflow
 
 From the repository root:
