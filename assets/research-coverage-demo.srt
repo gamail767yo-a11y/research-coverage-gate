@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:05,875
+Good-looking research can still miss evidence. Research Coverage Gate makes the gap visible.
+
+2
+00:00:05,875 --> 00:00:12,417
+Generate a plan, hash the exact file, and run the matrix. Everything here is a synthetic fixture.
+
+3
+00:00:12,417 --> 00:00:20,000
+One source observes seventy-four of seventy-four. A second observes fifty of seventy-four, so twenty-four are missing.
+
+4
+00:00:20,000 --> 00:00:26,500
+Blocked access is not empty. A missing source is not zero. Only two of five scopes are covered.
+
+5
+00:00:26,500 --> 00:00:34,208
+Open the standalone dashboard. It stays offline, and never claims global completeness or live source coverage.

@@ -1,0 +1,107 @@
+{
+  "authorized": false,
+  "covered_source_count": 2,
+  "durable_latest": false,
+  "evaluation_ms": 1798675204000,
+  "global_coverage": false,
+  "incomplete_source_count": 3,
+  "live_ready": false,
+  "max_age_ms": 300000,
+  "missing_sources": [
+    {
+      "next_step": "inspect_missing_pages",
+      "source_slot": "S02",
+      "status": "PARTIAL"
+    },
+    {
+      "next_step": "review_access_without_bypass",
+      "source_slot": "S03",
+      "status": "BLOCKED"
+    },
+    {
+      "next_step": "provide_selected_observation",
+      "source_slot": "S04",
+      "status": "MISSING"
+    }
+  ],
+  "mode": "offline_fixture",
+  "overall_status": "INCOMPLETE",
+  "plan_file_sha256_verified": true,
+  "run_scoped_chronology": true,
+  "schema": "research-gate.matrix-report.v2",
+  "selected_source_count": 5,
+  "semantic_truth_verified": false,
+  "simulated": true,
+  "sources": [
+    {
+      "collection": "issue-comments",
+      "expected_count": 74,
+      "missing_count": 0,
+      "next_step": "none",
+      "observations_processed": 1,
+      "observations_selected": 1,
+      "observed_count": 74,
+      "observed_pages": 2,
+      "reason": "selected_coverage",
+      "source_slot": "S01",
+      "status": "COMPLETE",
+      "target_kind": "issue"
+    },
+    {
+      "collection": "issue-comments",
+      "expected_count": 74,
+      "missing_count": 24,
+      "next_step": "inspect_missing_pages",
+      "observations_processed": 1,
+      "observations_selected": 1,
+      "observed_count": 50,
+      "observed_pages": 1,
+      "reason": "selected_coverage",
+      "source_slot": "S02",
+      "status": "PARTIAL",
+      "target_kind": "issue"
+    },
+    {
+      "collection": "issue-comments",
+      "expected_count": null,
+      "missing_count": null,
+      "next_step": "review_access_without_bypass",
+      "observations_processed": 1,
+      "observations_selected": 1,
+      "observed_count": null,
+      "observed_pages": 1,
+      "reason": "selected_coverage",
+      "source_slot": "S03",
+      "status": "BLOCKED",
+      "target_kind": "issue"
+    },
+    {
+      "collection": "issue-comments",
+      "expected_count": null,
+      "missing_count": null,
+      "next_step": "provide_selected_observation",
+      "observations_processed": 0,
+      "observations_selected": 0,
+      "observed_count": null,
+      "observed_pages": null,
+      "reason": "missing_observation",
+      "source_slot": "S04",
+      "status": "MISSING",
+      "target_kind": "issue"
+    },
+    {
+      "collection": "issue-comments",
+      "expected_count": 0,
+      "missing_count": 0,
+      "next_step": "none",
+      "observations_processed": 1,
+      "observations_selected": 1,
+      "observed_count": 0,
+      "observed_pages": 1,
+      "reason": "selected_coverage",
+      "source_slot": "S05",
+      "status": "EMPTY",
+      "target_kind": "issue"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-{{HASH}}'; img-src 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Research Coverage Gate — Coverage audit</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to coverage report</a>
+<header class="mast">
+  <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M6 4h24v6H12v16h18v6H6z" fill="currentColor"/><path d="M17 15h13v6H17z" fill="currentColor"/></svg><div><strong>Coverage Gate</strong><span>Research evidence review</span></div></div>
+  <nav aria-label="Report sections"><a href="#scope">Scope</a><a href="#sources">Sources</a><a href="#claims">Claims</a></nav>
+  <span class="mode">Offline fixture</span>
+</header>
+<main id="main">
+  <div class="headline">
+    <div><p class="eyebrow">Research audit / Bounded evidence</p><h1>What was actually covered?</h1><p class="dek">An evidence record for a defined research question, not a proof that its conclusions are true.</p></div>
+    <div id="verdict" class="verdict"><span>Recorded coverage</span><strong id="status">UNKNOWN</strong><p id="status-detail"></p></div>
+  </div>
+  <div class="boundary-line"><span><strong>Coverage ≠ truth.</strong> Missing, stale or inaccessible evidence is never a negative finding.</span><button type="button" disabled>Live research unavailable</button></div>
+  <section id="scope" aria-labelledby="scope-title">
+    <div class="section-head"><div><p class="eyebrow">01 / Declared scope</p><h2 id="scope-title">Request &amp; evidence</h2></div><span class="small">Bounded record only</span></div>
+    <div class="scope-grid">
+      <article class="request"><h3>Requested</h3><div id="request-detail"></div></article>
+      <article class="witness"><h3>Observed</h3><div id="observed-detail"></div></article>
+      <aside class="gate-note"><h3>Evidence limits</h3><p id="scope-note"></p><p>Neither withheld evidence nor missing data means the source has no results. Actual source text and private identifiers are not included.</p><p>Within a local session, chronology covers validated observations of the same scope only. Invalid or unbound attempts do not replace a prior valid receipt. No global or restart history is established.</p></aside>
+    </div>
+  </section>
+  <section id="sources" aria-labelledby="sources-title">
+    <div class="section-head"><div><p class="eyebrow">02 / Coverage matrix</p><h2 id="sources-title">Source ledger</h2><p class="small">Inspect each source's result status and the recorded gaps.</p></div><span id="source-total" class="small"></span></div>
+    <div class="matrix">
+      <section class="index" aria-label="Source list">
+        <div class="index-top"><h3>Requested sources</h3><span id="filtered-count" role="status"></span></div>
+        <div class="filters" role="group" aria-label="Filter sources">
+          <button type="button" data-filter="all" aria-pressed="true" aria-controls="source-list">All</button>
+          <button type="button" data-filter="gap" aria-pressed="false" aria-controls="source-list">Coverage gaps</button>
+          <button type="button" data-filter="empty" aria-pressed="false" aria-controls="source-list">Scoped empty</button>
+        </div>
+        <p id="selection-note" class="small selection-note" role="status"></p>
+        <div class="list-head"><span>Source / evidence</span><span>Status</span></div>
+        <div id="source-list"></div>
+      </section>
+      <section id="source-detail" class="detail" tabindex="-1" aria-label="Selected source evidence"></section>
+    </div>
+  </section>
+  <section id="claims" aria-labelledby="claims-title">
+    <div class="section-head"><div><p class="eyebrow">03 / Claim boundaries</p><h2 id="claims-title">What can be said?</h2><p class="small">Coverage checks constrain scope claims. They do not verify facts or authorize another fetch.</p></div></div>
+    <div class="claim-grid">
+      <div class="claim-column permitted"><h3>Supported by recorded coverage</h3><div id="allowed-claims"></div></div>
+      <div class="claim-column withheld"><h3>Withheld / not established</h3><div id="withheld-claims"></div></div>
+    </div>
+  </section>
+  <footer><span>Coverage Gate · Read-only fixture report</span><span>No live fetching · No source text · No action authority</span></footer>
+</main>
+<noscript>This local report uses JavaScript to display bounded synthetic evidence. No live source is connected.</noscript>
+<script id="coverage-model" type="application/json">{{MODEL}}</script>
+<script>{{SCRIPT}}</script>
+</body>
+</html>

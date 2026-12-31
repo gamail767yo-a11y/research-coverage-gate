@@ -1,0 +1,226 @@
+{
+  "claims": [
+    {
+      "claim_id": "fixture-observed-count",
+      "kind": "observed_count",
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-labs/sample",
+        "scope_key": "55213eab30d9959119241286f621d9d1a4df5a4ed8c9e13e4598d3216cb7f5d1",
+        "target_kind": "issue",
+        "target_number": 17
+      },
+      "value": 74
+    },
+    {
+      "claim_id": "fixture-observed-ids",
+      "kind": "observed_item_ids",
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-labs/sample",
+        "scope_key": "55213eab30d9959119241286f621d9d1a4df5a4ed8c9e13e4598d3216cb7f5d1",
+        "target_kind": "issue",
+        "target_number": 17
+      },
+      "value": [
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040,
+        1041,
+        1042,
+        1043,
+        1044,
+        1045,
+        1046,
+        1047,
+        1048,
+        1049,
+        1050,
+        1051,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1058,
+        1059,
+        1060,
+        1061,
+        1062,
+        1063,
+        1064,
+        1065,
+        1066,
+        1067,
+        1068,
+        1069,
+        1070,
+        1071,
+        1072,
+        1073,
+        1074
+      ]
+    },
+    {
+      "claim_id": "fixture-complete-count",
+      "kind": "complete_scope_count",
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-labs/sample",
+        "scope_key": "55213eab30d9959119241286f621d9d1a4df5a4ed8c9e13e4598d3216cb7f5d1",
+        "target_kind": "issue",
+        "target_number": 17
+      },
+      "value": 74
+    },
+    {
+      "claim_id": "fixture-all-observed",
+      "kind": "all_scope_items_observed",
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-labs/sample",
+        "scope_key": "55213eab30d9959119241286f621d9d1a4df5a4ed8c9e13e4598d3216cb7f5d1",
+        "target_kind": "issue",
+        "target_number": 17
+      },
+      "value": true
+    },
+    {
+      "claim_id": "fixture-empty",
+      "kind": "scope_empty",
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-labs/sample",
+        "scope_key": "55213eab30d9959119241286f621d9d1a4df5a4ed8c9e13e4598d3216cb7f5d1",
+        "target_kind": "issue",
+        "target_number": 17
+      },
+      "value": true
+    },
+    {
+      "claim_id": "fixture-global",
+      "kind": "no_complaints",
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-labs/sample",
+        "scope_key": "55213eab30d9959119241286f621d9d1a4df5a4ed8c9e13e4598d3216cb7f5d1",
+        "target_kind": "issue",
+        "target_number": 17
+      },
+      "value": true
+    },
+    {
+      "claim_id": "fixture-text",
+      "kind": "semantic_truth",
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-labs/sample",
+        "scope_key": "55213eab30d9959119241286f621d9d1a4df5a4ed8c9e13e4598d3216cb7f5d1",
+        "target_kind": "issue",
+        "target_number": 17
+      },
+      "value": true
+    },
+    {
+      "claim_id": "fixture-all-reviewed",
+      "kind": "all_comments_reviewed",
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-labs/sample",
+        "scope_key": "55213eab30d9959119241286f621d9d1a4df5a4ed8c9e13e4598d3216cb7f5d1",
+        "target_kind": "issue",
+        "target_number": 17
+      },
+      "value": true
+    }
+  ],
+  "evaluated_at": 1798675209000,
+  "fetched_at": 1798675209000,
+  "max_age_ms": 300000,
+  "mode": "offline_fixture",
+  "responses": {
+    "closing": null,
+    "opening": {
+      "body_b64": "ewogICJpZCI6IDgyMTczNiwKICAibnVtYmVyIjogMTcsCiAgInVybCI6ICJodHRwczovL2FwaS5naXRodWIuY29tL3JlcG9zL2ZpeHR1cmUtbGFicy9zYW1wbGUvaXNzdWVzLzE3IiwKICAiaHRtbF91cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2ZpeHR1cmUtbGFicy9zYW1wbGUvaXNzdWVzLzE3IiwKICAiY29tbWVudHMiOiA3NCwKICAiY3JlYXRlZF9hdCI6ICIyMDI2LTEyLTAxVDExOjAwOjAwWiIsCiAgInVwZGF0ZWRfYXQiOiAiMjAyNi0xMi0yMlQwOTowMDowMFoiLAogICJib2R5IjogIlN5bnRoZXRpYyBmaXh0dXJlIG1ldGFkYXRhLiBOb3QgYSByZWFsIHVzZXIncyBjb250ZW50LiIsCiAgImF1dGhvcl9hc3NvY2lhdGlvbiI6ICJPV05FUiIsCiAgInN0YXRlIjogIm9wZW4iCn0=",
+      "body_complete": true,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "headers_complete": true,
+      "http_status": 200,
+      "method": "GET",
+      "observed_at": 1798675205000,
+      "request_url": "https://api.github.com/repos/fixture-labs/sample/issues/17"
+    },
+    "pages": [
+      {
+        "body_b64": "U3ludGhldGljIGFjY2VzcyByZWZ1c2VkLg==",
+        "body_complete": true,
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "headers_complete": true,
+        "http_status": 403,
+        "method": "GET",
+        "observed_at": 1798675206000,
+        "request_url": "https://api.github.com/repos/fixture-labs/sample/issues/17/comments?page=1&per_page=50"
+      }
+    ]
+  },
+  "schema": "research-gate.manual-fixture.v1",
+  "scope": {
+    "collection": "issue-comments",
+    "provider": "github",
+    "repository": "fixture-labs/sample",
+    "scope_key": "55213eab30d9959119241286f621d9d1a4df5a4ed8c9e13e4598d3216cb7f5d1",
+    "target_kind": "issue",
+    "target_number": 17
+  },
+  "simulated": true
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.sqlite
+*.db
+.DS_Store
+/plan.json
+/report.json
+/matrix.html
+/selected.json

@@ -1,0 +1,22 @@
+{
+  "authorized": false,
+  "automatic_retry": false,
+  "comments_observed": null,
+  "complete_scope_count": null,
+  "coverage_status": "UNKNOWN",
+  "declared_comment_count": null,
+  "exact_body_bytes": null,
+  "exact_body_sha256": null,
+  "global_coverage": false,
+  "http_status": null,
+  "live_ready": false,
+  "metadata_status": "configured_proxy_unsupported",
+  "mode": "public_api_observation",
+  "request_attempted": false,
+  "requests_max": 1,
+  "schema": "research-gate.public-metadata-observation.v2",
+  "semantic_truth_verified": false,
+  "simulated": false,
+  "snapshot_stability_proven": false,
+  "source_authenticated": false
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Research Coverage Gate</title><desc id="d">A matrix of evidence coverage, with a highlighted incomplete source.</desc>
+<rect width="1200" height="360" rx="22" fill="#0b1425"/><rect x="2" y="2" width="1196" height="356" rx="20" fill="none" stroke="#294464" stroke-width="2"/>
+<g transform="translate(52 44)" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect x="0" y="0" width="56" height="56" rx="12" fill="#25b9aa"/><path d="M14 16h12v12H14zm16 0h12v12H30zM14 32h12v12H14z" fill="#091624"/><path d="M31 38h10" stroke="#091624" stroke-width="4" stroke-linecap="round"/>
+<text x="74" y="24" font-size="15" font-weight="700" fill="#83c5e8" letter-spacing="3">EVIDENCE TOOLKIT</text><text x="74" y="49" font-size="15" fill="#9ab0c8">Offline preview · v0.2</text>
+<text x="0" y="118" font-size="50" font-weight="750" fill="#edf5ff">Research Coverage Gate</text>
+<text x="0" y="162" font-size="26" fill="#abc2d9">Reliable scope counts. Explicit gaps.</text>
+<text x="0" y="194" font-size="26" fill="#abc2d9">No invented completeness.</text>
+<rect x="0" y="232" width="160" height="40" rx="20" fill="#183d44"/><text x="80" y="258" text-anchor="middle" font-size="16" fill="#75ddcb" font-weight="700">SYNTHETIC</text>
+<rect x="172" y="232" width="194" height="40" rx="20" fill="#213b59"/><text x="269" y="258" text-anchor="middle" font-size="16" fill="#b8d8f7" font-weight="700">SHA-PINNED PLAN</text>
+<rect x="378" y="232" width="162" height="40" rx="20" fill="#2b334b"/><text x="459" y="258" text-anchor="middle" font-size="16" fill="#dfe8f4" font-weight="700">NO LIVE CLAIM</text>
+</g>
+<g transform="translate(790 72)" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect width="355" height="216" rx="16" fill="#14243a" stroke="#385372"/>
+<text x="24" y="39" fill="#e6f1ff" font-size="20" font-weight="700">Selected scope matrix</text>
+<g font-size="16" fill="#a7bed2"><text x="24" y="81">S01</text><text x="24" y="119">S02</text><text x="24" y="157">S03</text><text x="24" y="195">S04</text></g>
+<rect x="88" y="65" width="132" height="23" rx="5" fill="#245d58"/><rect x="88" y="103" width="90" height="23" rx="5" fill="#a26b2b"/><rect x="178" y="103" width="42" height="23" rx="5" fill="#513e36" stroke="#d9a253" stroke-dasharray="4 4"/><rect x="88" y="141" width="132" height="23" rx="5" fill="#303e53"/><rect x="88" y="179" width="132" height="23" rx="5" fill="#303e53"/>
+<g font-weight="700" font-size="15"><text x="235" y="82" fill="#92e6d2">COMPLETE</text><text x="235" y="120" fill="#ffcb84">PARTIAL</text><text x="235" y="158" fill="#99aabe">BLOCKED</text><text x="235" y="196" fill="#99aabe">MISSING</text></g>
+</g>
+</svg>

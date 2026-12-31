@@ -1,0 +1,84 @@
+{
+  "evaluation_ms": 1798675204000,
+  "max_age_ms": 300000,
+  "mode": "offline_fixture",
+  "plan_sha256": "3bd702b7d0a83ae574db0a6c086fbf229025a84e48c9ebd733506b89ac26460b",
+  "schema": "research-gate.matrix-plan.v2",
+  "sources": [
+    {
+      "observations": [
+        {
+          "kind": "builtin",
+          "scenario": "complete-74"
+        }
+      ],
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-alpha/demo",
+        "scope_key": "9c6698257d8329a1ba8c544283b1b8ae5a3558cdf5c554648a6abd15fdbc8899",
+        "target_kind": "issue",
+        "target_number": 17
+      }
+    },
+    {
+      "observations": [
+        {
+          "kind": "builtin",
+          "scenario": "terminal-short-74"
+        }
+      ],
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-beta/demo",
+        "scope_key": "76265cfe7cf85b7b5314cf1980c4fed8b78f5f75cdac20bce010d94c209c766f",
+        "target_kind": "issue",
+        "target_number": 9
+      }
+    },
+    {
+      "observations": [
+        {
+          "kind": "builtin",
+          "scenario": "blocked"
+        }
+      ],
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-gamma/demo",
+        "scope_key": "8da99e21cb8fa1140a61813a2e5e988751e29950df6e599d2e3631025d73332f",
+        "target_kind": "issue",
+        "target_number": 12
+      }
+    },
+    {
+      "observations": [],
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-delta/demo",
+        "scope_key": "1c0ded9b341017d015971237bc62c6d5e8092c12ed89af7596a380d30a8dbf93",
+        "target_kind": "issue",
+        "target_number": 6
+      }
+    },
+    {
+      "observations": [
+        {
+          "kind": "builtin",
+          "scenario": "empty"
+        }
+      ],
+      "scope": {
+        "collection": "issue-comments",
+        "provider": "github",
+        "repository": "fixture-epsilon/demo",
+        "scope_key": "c7a675784332db452560dbd90709542565c62f0befcabe5c87d87c20ebfcb4b7",
+        "target_kind": "issue",
+        "target_number": 21
+      }
+    }
+  ]
+}
