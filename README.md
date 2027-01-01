@@ -35,6 +35,8 @@ Run the matching two-page example with `python examples/export-audit/demo.py --c
 
 **New candidate capability:** import your own explicitly selected GitHub REST JSON files, independent of the bundled fixtures. Accepts the body-only page array produced by `gh api --paginate --slurp` and optional opening/closing issue metadata. Verify SHA-256 pins, comment scope, page shapes, duplicate or reordered IDs, available bodies and count agreement. The CLI writes a redacted JSON or HTML report with no credentials, comment text, user names or source URLs.
 
+To collect with GitHub CLI, use **gh 2.48+ with `--slurp` support** and existing authorized access. Older versions cannot produce the required nested page array with that command; already selected JSON files need no GitHub CLI.
+
 See [the exact export workflow, quickstart and exit codes](docs/EXPORT-AUDIT.md). The audit never launches `gh`, fetches URLs or consumes credentials. It does not claim that the source is current, authenticated or complete: body-only exports lack trusted transport headers and chronology. Live coverage stays **UNKNOWN**, even when reported and selected counts match.
 
 ## The problem
