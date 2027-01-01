@@ -26,7 +26,24 @@ Prepare these files outside the repository:
 
 For your own authorized scope, one way to create the files is to use the official [GitHub CLI](https://cli.github.com/manual/gh_api), separately from this tool. This makes actual read-only GitHub requests using your existing GitHub CLI access. Review the endpoint, use only a repository and issue you are authorized to read, and stop if any command fails. Do not copy tokens or HTTP headers into these files. If you already have files in the right shape, no requests are needed.
 
-Example for Bash or zsh; **replace the checkout path and placeholders**, run in a private local directory:
+### Check the optional collector first
+
+If you collect with GitHub CLI, use **gh 2.48.0 or later** with `--slurp`
+support (introduced in [GitHub CLI 2.48.0](https://github.com/cli/cli/releases/tag/v2.48.0))
+and authorized, signed-in access. Run `gh api --help` and check for
+`--slurp` before collecting; older installations may return
+`unknown flag: --slurp`. Update through the [official GitHub CLI
+installation instructions](https://github.com/cli/cli#installation), or use
+already selected nested-page JSON files. Do not remove `--slurp` as a
+workaround: plain `--paginate` emits separate JSON documents, not the
+required single array of pages.
+
+The offline importer and invented fixture need neither `gh` nor a GitHub
+account. The optional collection example below uses your own authorized
+GitHub CLI session; it does not ask for or record a token.
+
+Example for Bash or zsh; **replace the checkout path and placeholders**
+and run this block as a script in a private local directory:
 
 ```bash
 set -e
@@ -34,6 +51,13 @@ umask 077
 REPO='OWNER/REPOSITORY'
 NUMBER=123
 CHECKOUT='/absolute/path/to/research-coverage-gate'
+
+# Stop before creating captures if this gh cannot preserve page boundaries.
+if ! gh api --help 2>/dev/null | grep -q -- '--slurp'; then
+  printf '%s\n' 'GitHub CLI with --slurp support is required (gh 2.48+).' >&2
+  exit 2
+fi
+
 ROOT=$(mktemp -d "$HOME/private-research-export.XXXXXX")
 cd "$ROOT"
 
